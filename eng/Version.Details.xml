@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Dependencies>
-  <Source Uri="https://github.com/dotnet/dotnet" Mapping="cecil" Sha="732780654ed96d87e7ab316858b2a03a3d8cacfe" BarId="343654" />
+  <Source Uri="https://github.com/dotnet/dotnet" Mapping="cecil" Sha="1895cd457072775c77c3f40023195bb465ffcc01" BarId="347370" />
   <ProductDependencies>
   </ProductDependencies>
   <ToolsetDependencies>
-    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="10.0.0-beta.26579.104">
+    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="10.0.0-beta.26629.118">
       <Uri>https://github.com/dotnet/dotnet</Uri>
-      <Sha>732780654ed96d87e7ab316858b2a03a3d8cacfe</Sha>
+      <Sha>1895cd457072775c77c3f40023195bb465ffcc01</Sha>
     </Dependency>
   </ToolsetDependencies>
 </Dependencies>
